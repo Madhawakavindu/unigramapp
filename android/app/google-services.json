@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "813220402782",
+    "project_id": "umapp-7e46d",
+    "storage_bucket": "umapp-7e46d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:813220402782:android:0564f151d1de7c524486cf",
+        "android_client_info": {
+          "package_name": "com.example.unigram"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAA6sc4ZiM3NaEIavkAcg2yB6_ea4AAcf4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
